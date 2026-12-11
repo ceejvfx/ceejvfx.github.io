@@ -367,35 +367,37 @@
 (function(){
   var APPS = {
     hub: {
-      name: "ZiiJhay Hub",
-      ver: "0.11",
-      tag: "All of ZiiJhay's apps in one place.",
-      ico: "apps/ziijhayhub.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.11/ZiiJhayHub.apk",
+      name: "CJ Hub",
+      ver: "0.12",
+      tag: "All of CJVFX's apps in one place.",
+      ico: "apps/cjhub.png",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk",
+      repo: "https://github.com/ceejvfx/cjhub",
       video: "apps/ads/hub-ad.mp4",
       shots: ["apps/shots/hub-1.png", "apps/shots/hub-2.png", "apps/shots/hub-3.png", "apps/shots/hub-4.png"],
-      about: "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
+      about: "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
       why: [
-        "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
+        "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
         "New apps appear in the Hub automatically — no need to hunt for links."
       ],
       how: [
-        "Open ZiiJhay Hub and browse the app list.",
+        "Open CJ Hub and browse the app list.",
         "Tap an app to read what it is for and how to use it.",
         "Tap Install to download the app, or Open if you already have it.",
         "When an update is ready, the app shows an Update found card — tap Download and install, or Skip for now."
       ]
     },
     hatch: {
-      name: "ZiiJhayHatch",
-      ver: "0.5",
+      name: "Hatch by CJVFX",
+      ver: "0.6",
       tag: "Open big ZIP files, even with almost no free space.",
-      ico: "apps/ziijhayhatch.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.5/ZiiJhayHatch.apk",
+      ico: "apps/hatch.png",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk",
+      repo: "https://github.com/ceejvfx/hatch",
       video: "apps/ads/hatch-ad.mp4",
       shots: ["apps/shots/hatch-1.png", "apps/shots/hatch-2.png"],
-      about: "ZiiJhayHatch opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. ZiiJhayHatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
+      about: "Hatch by CJVFX opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. Hatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
       why: [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
         "Made for phones with small storage: the app itself is tiny, and it keeps working in the background with a progress notification.",
@@ -403,7 +405,7 @@
         "It can also save files straight into a game's folder on newer Android, using root or Shizuku."
       ],
       how: [
-        "Open ZiiJhayHatch. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
+        "Open Hatch. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
         "Tap Choose a ZIP File and pick the ZIP you want to open.",
         "Look at the list of what is inside, and at the line that says how much free space you need. It is only as big as the largest file inside.",
         "Choose where the files should go, then tap Start.",
@@ -413,22 +415,23 @@
       ]
     },
     pack: {
-      name: "ZiiJhayPack",
-      ver: "0.5",
+      name: "Pack by CJVFX",
+      ver: "0.6",
       tag: "Pack a game's files into one shareable file — no re-downloading.",
-      ico: "apps/ziijhaypack.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.5/ZiiJhayPack.apk",
+      ico: "apps/pack.png",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk",
+      repo: "https://github.com/ceejvfx/pack",
       video: "apps/ads/pack-ad.mp4",
       shots: ["apps/shots/pack-1.png", "apps/shots/pack-2.png", "apps/shots/pack-3.png", "apps/shots/pack-4.png", "apps/shots/pack-5.png", "apps/shots/pack-6.png"],
-      about: "ZiiJhayPack takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, ZiiJhayPack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
+      about: "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
       why: [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
         "Every file in a pack is checked with a fingerprint (SHA-256), so a broken or half-downloaded pack is caught before it touches your game.",
-        "Newer Android hides the game folders from normal apps. ZiiJhayPack can reach them with root or Shizuku, and shows you a step-by-step guide inside the app.",
+        "Newer Android hides the game folders from normal apps. Pack can reach them with root or Shizuku, and shows you a step-by-step guide inside the app.",
         "Before it restores over your current files, it can back them up first — and if a pack was made for a different version of the game, it warns you."
       ],
       how: [
-        "Open ZiiJhayPack and tap Pack.",
+        "Open Pack and tap Pack.",
         "Choose how the app may reach the game folders: Root if your phone is rooted, Shizuku if you use the Shizuku app, or Folder grant. A short guide inside the app walks you through the one you pick.",
         "Pick the game from the list. Only apps that really have data or obb files are shown.",
         "Choose what to pack: the OBB files, the Data files, or both. Give the pack a name, choose where to save it, then tap Pack. The app checks every file when it is done.",
@@ -439,10 +442,11 @@
     },
     ktask: {
       name: "K-Task ZJ",
-      ver: "0.6",
+      ver: "0.7",
       tag: "Put background apps to sleep and keep your phone fast.",
       ico: "apps/ktaskzj-icon.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.6/KTaskZJ.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk",
+      repo: "https://github.com/ceejvfx/ktaskzj",
       video: "apps/ads/ktask-ad.mp4",
       shots: ["apps/shots/ktaskzj-1.png", "apps/shots/ktaskzj-2.png", "apps/shots/ktaskzj-3.png"],
       about: "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
@@ -463,11 +467,12 @@
     },
     gx: {
       name: "Gx Galaxy",
-      ver: "0.12",
+      ver: "0.13",
       tag: "Your own game space — boost, an in-game bar, and a console lobby. In development — free to try.",
       ico: "apps/gxgalaxy.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy.apk",
-      video: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy_Ad.mp4",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk",
+      repo: "https://github.com/ceejvfx/gxgalaxy",
+      video: "apps/ads/gx-ad.mp4",
       about: "In development — early build, free to try. Gx Galaxy is my own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
       why: [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
@@ -484,21 +489,22 @@
       ]
     },
     dupe: {
-      name: "ZiiJHayDupe",
-      ver: "0.9",
+      name: "Dupe by CJVFX",
+      ver: "0.10",
       tag: "Find exact copies of the same file and remove the extras safely.",
-      ico: "apps/ziijhaydupe.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/ZiiJHayDupe.apk",
+      ico: "apps/dupe.png",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk",
+      repo: "https://github.com/ceejvfx/dupe",
       video: "apps/ads/dupe-ad.mp4",
-      about: "ZiiJHayDupe finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
+      about: "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
       why: [
-        "Copies pile up quietly: the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
+        "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
         "Safe by design: only files with identical size and identical contents are marked. Different songs that share a name are different files and are never touched, and one copy in every group always stays.",
         "No root needed: Normal mode scans your music, photos, videos and downloads on any phone, and removed files go to the system trash first on Android 11 and up. Shizuku and Root modes can reach more of the storage — there, removal is permanent, and the app says so plainly.",
         "Clean names fixes messy downloads in bulk: track numbers and copy marks are stripped with a preview and per-file checkboxes, and anything that would collide is skipped, never overwritten."
       ],
       how: [
-        "Open ZiiJHayDupe and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
+        "Open Dupe and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
         "Tap Scan. The app looks through your music, photos, videos and downloads — and any folder you pick. You can leave the app while it works; the progress stays in the notification.",
         "Look at the groups it finds. Each group is copies of exactly the same file, and one copy is suggested to keep — usually the one with the cleanest name.",
         "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
@@ -506,13 +512,14 @@
       ]
     },
     wake: {
-      name: "ZiiJHayWake",
-      ver: "0.8",
+      name: "Wake by CJVFX",
+      ver: "0.9",
       tag: "Wake up at your stop — sleep on the ride, never past it.",
-      ico: "apps/ziijhaywake.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.8/ZiiJHayWake.apk",
+      ico: "apps/wake.png",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk",
+      repo: "https://github.com/ceejvfx/wake",
       video: "apps/ads/wake-ad.mp4",
-      about: "ZiiJHayWake wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
+      about: "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
       why: [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
         "See the whole ride: the trip map (and a full-screen tappable map) shows C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance. Honest note: the route is a driving-profile guide, so a jeepney or bus may take a slightly different road.",
@@ -522,7 +529,7 @@
       how: [
         "Save your stop: add a place from your current GPS location, drop a pin on the map, or search for it by name. Pick your wake radius — 500 m is a good default.",
         "Start a trip to that place before you ride, or use the Quick Settings tile for a one-tap trip to your last place.",
-        "Sleep. ZiiJHayWake checks your GPS in the background — rarely while you are far away, more often as you get close, to save battery. The trip map follows the real road route when online, with a turn-by-turn banner and steps.",
+        "Sleep. Wake checks your GPS in the background — rarely while you are far away, more often as you get close, to save battery. The trip map follows the real road route when online, with a turn-by-turn banner and steps.",
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place or a whole Philippine region; choose your GPS update interval (Auto or 1/3/5/10/30 seconds); or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ]
@@ -538,6 +545,7 @@
   var whyEl = document.getElementById('amWhy');
   var howEl = document.getElementById('amHow');
   var dlEl = document.getElementById('amDl');
+  var repoEl = document.getElementById('amRepo');
   var mainImg = document.getElementById('amMain');
   var thumbsEl = document.getElementById('amThumbs');
   var galleryEl = modal.querySelector('.am-gallery');
@@ -583,6 +591,7 @@
     fillList(howEl, d.how);
     dlEl.href = d.dl;
     dlEl.textContent = 'Download APK' + (d.ver ? ' · v' + d.ver : '');
+    if(repoEl){ repoEl.href = d.repo || '#'; repoEl.hidden = !d.repo; }
     var isHub = (key === 'hub');
     insideEl.hidden = !isHub;
     backBtn.hidden = isHub;

@@ -485,10 +485,11 @@
     },
     dupe: {
       name: "ZiiJHayDupe",
-      ver: "0.8",
+      ver: "0.9",
       tag: "Find exact copies of the same file and remove the extras safely.",
       ico: "apps/ziijhaydupe.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.8/ZiiJHayDupe.apk",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/ZiiJHayDupe.apk",
+      video: "apps/ads/dupe-ad.mp4",
       about: "ZiiJHayDupe finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
       why: [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",

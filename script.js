@@ -368,10 +368,10 @@
   var APPS = {
     hub: {
       name: "ZiiJhay Hub",
-      ver: "0.9",
+      ver: "0.10",
       tag: "All of ZiiJhay's apps in one place.",
       ico: "apps/ziijhayhub.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/ZiiJhayHub.apk",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.10/ZiiJHayHub.apk",
       video: "apps/ads/hub-ad.mp4",
       shots: ["apps/shots/hub-1.png", "apps/shots/hub-2.png", "apps/shots/hub-3.png", "apps/shots/hub-4.png"],
       about: "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",

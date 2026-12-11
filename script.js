@@ -368,6 +368,7 @@
   var APPS = {
     hub: {
       name: "ZiiJhay Hub",
+      ver: "0.9",
       tag: "All of ZiiJhay's apps in one place.",
       ico: "apps/ziijhayhub.png",
       dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/ZiiJhayHub.apk",
@@ -388,6 +389,7 @@
     },
     hatch: {
       name: "ZiiJhayHatch",
+      ver: "0.5",
       tag: "Open big ZIP files, even with almost no free space.",
       ico: "apps/ziijhayhatch.png",
       dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.5/ZiiJhayHatch.apk",
@@ -412,6 +414,7 @@
     },
     pack: {
       name: "ZiiJhayPack",
+      ver: "0.5",
       tag: "Pack a game's files into one shareable file — no re-downloading.",
       ico: "apps/ziijhaypack.png",
       dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.5/ZiiJhayPack.apk",
@@ -436,6 +439,7 @@
     },
     ktask: {
       name: "K-Task ZJ",
+      ver: "0.6",
       tag: "Put background apps to sleep and keep your phone fast.",
       ico: "apps/ktaskzj-icon.png",
       dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.6/KTaskZJ.apk",
@@ -459,9 +463,11 @@
     },
     gx: {
       name: "Gx Galaxy",
+      ver: "0.12",
       tag: "Your own game space — boost, an in-game bar, and a console lobby. In development — free to try.",
       ico: "apps/gxgalaxy.png",
       dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy.apk",
+      video: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy_Ad.mp4",
       about: "In development — early build, free to try. Gx Galaxy is my own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
       why: [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
@@ -475,6 +481,27 @@
         "In the Lobby, pick a game and tap BOOST & PLAY. The launch sequence shows each step as it really happens.",
         "In the game, open the bar from the floating icon or your edge swipe: the crosshair, chips, tools and panels are all there.",
         "After playing, check the Results and Career pages for your FPS, playtime and achievements."
+      ]
+    },
+    dupe: {
+      name: "ZiiJHayDupe",
+      ver: "0.8",
+      tag: "Find exact copies of the same file and remove the extras safely.",
+      ico: "apps/ziijhaydupe.png",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.8/ZiiJHayDupe.apk",
+      about: "ZiiJHayDupe finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
+      why: [
+        "Copies pile up quietly: the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
+        "Safe by design: only files with identical size and identical contents are marked. Different songs that share a name are different files and are never touched, and one copy in every group always stays.",
+        "No root needed: Normal mode scans your music, photos, videos and downloads on any phone, and removed files go to the system trash first on Android 11 and up. Shizuku and Root modes can reach more of the storage — there, removal is permanent, and the app says so plainly.",
+        "Clean names fixes messy downloads in bulk: track numbers and copy marks are stripped with a preview and per-file checkboxes, and anything that would collide is skipped, never overwritten."
+      ],
+      how: [
+        "Open ZiiJHayDupe and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
+        "Tap Scan. The app looks through your music, photos, videos and downloads — and any folder you pick. You can leave the app while it works; the progress stays in the notification.",
+        "Look at the groups it finds. Each group is copies of exactly the same file, and one copy is suggested to keep — usually the one with the cleanest name.",
+        "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
+        "To tidy file names, open the Clean names tab: it previews old name to new name (\"27. You Don't Know Me.mp3\" becomes \"You Don't Know Me.mp3\"), you tick the ones you want, and collisions are skipped and flagged — nothing is ever overwritten."
       ]
     }
   };
@@ -527,11 +554,12 @@
     ico.src = d.ico;
     ico.alt = d.name + ' icon';
     nameEl.textContent = d.name;
-    tagEl.textContent = d.tag;
+    tagEl.textContent = d.tag + (d.ver ? ' · v' + d.ver : '');
     aboutEl.textContent = d.about;
     fillList(whyEl, d.why);
     fillList(howEl, d.how);
     dlEl.href = d.dl;
+    dlEl.textContent = 'Download APK' + (d.ver ? ' · v' + d.ver : '');
     var isHub = (key === 'hub');
     insideEl.hidden = !isHub;
     backBtn.hidden = isHub;
@@ -588,7 +616,7 @@
     tx.className = 'am-row-tx';
     var nm = document.createElement('span');
     nm.className = 'am-row-name';
-    nm.textContent = d.name;
+    nm.textContent = d.name + (d.ver ? ' · v' + d.ver : '');
     var tg = document.createElement('span');
     tg.className = 'am-row-tag';
     tg.textContent = d.tag;

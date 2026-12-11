@@ -368,10 +368,10 @@
   var APPS = {
     hub: {
       name: "ZiiJhay Hub",
-      ver: "0.10",
+      ver: "0.11",
       tag: "All of ZiiJhay's apps in one place.",
       ico: "apps/ziijhayhub.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.10/ZiiJHayHub.apk",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.11/ZiiJhayHub.apk",
       video: "apps/ads/hub-ad.mp4",
       shots: ["apps/shots/hub-1.png", "apps/shots/hub-2.png", "apps/shots/hub-3.png", "apps/shots/hub-4.png"],
       about: "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
@@ -503,6 +503,28 @@
         "Look at the groups it finds. Each group is copies of exactly the same file, and one copy is suggested to keep — usually the one with the cleanest name.",
         "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
         "To tidy file names, open the Clean names tab: it previews old name to new name (\"27. You Don't Know Me.mp3\" becomes \"You Don't Know Me.mp3\"), you tick the ones you want, and collisions are skipped and flagged — nothing is ever overwritten."
+      ]
+    },
+    wake: {
+      name: "ZiiJHayWake",
+      ver: "0.7",
+      tag: "Wake up at your stop — sleep on the ride, never past it.",
+      ico: "apps/ziijhaywake.png",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.7/ZiiJHayWake.apk",
+      video: "apps/ads/wake-ad.mp4",
+      about: "ZiiJHayWake wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
+      why: [
+        "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
+        "See the whole ride: the trip map (and a full-screen tappable map) shows C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance. Honest note: the route is a driving-profile guide, so a jeepney or bus may take a slightly different road.",
+        "Works offline where it matters: the wake alarm needs no internet once a place is saved, you can download offline maps around each place, and offline trips reuse the cached route for that stop — labelled cached, never faked.",
+        "Rescue and convenience: if you pass your stop and keep moving away, a stronger missed-stop alarm tells you to get off at the next safe stop; a Quick Settings tile and an opt-in auto-start watch start trips fast; and you can share a one-time trip snapshot with distance and ETA."
+      ],
+      how: [
+        "Save your stop: add a place from your current GPS location, drop a pin on the map, or search for it by name. Pick your wake radius — 500 m is a good default.",
+        "Start a trip to that place before you ride, or use the Quick Settings tile for a one-tap trip to your last place.",
+        "Sleep. ZiiJHayWake checks your GPS in the background — rarely while you are far away, more often as you get close, to save battery. The trip map follows the real road route when online, with a turn-by-turn banner and steps.",
+        "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
+        "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place; or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ]
     }
   };

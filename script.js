@@ -507,10 +507,10 @@
     },
     wake: {
       name: "ZiiJHayWake",
-      ver: "0.7",
+      ver: "0.8",
       tag: "Wake up at your stop — sleep on the ride, never past it.",
       ico: "apps/ziijhaywake.png",
-      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.7/ZiiJHayWake.apk",
+      dl: "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.8/ZiiJHayWake.apk",
       video: "apps/ads/wake-ad.mp4",
       about: "ZiiJHayWake wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
       why: [
@@ -524,7 +524,7 @@
         "Start a trip to that place before you ride, or use the Quick Settings tile for a one-tap trip to your last place.",
         "Sleep. ZiiJHayWake checks your GPS in the background — rarely while you are far away, more often as you get close, to save battery. The trip map follows the real road route when online, with a turn-by-turn banner and steps.",
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
-        "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place; or turn on the auto-start watch so trips start by themselves when you seem to be riding."
+        "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place or a whole Philippine region; choose your GPS update interval (Auto or 1/3/5/10/30 seconds); or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ]
     }
   };

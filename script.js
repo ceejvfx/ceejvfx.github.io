@@ -555,30 +555,6 @@
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place or a whole Philippine region; choose your GPS update interval (Auto or 1/3/5/10/30 seconds); or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ]
-    },
-    ziprar: {
-      name: "ZipRAR by CJVFX",
-      ver: "0.1.0",
-      tag: "Free RAR, ZIP and 7z archiver for Windows and Linux.",
-      ico: "apps/ziprar.png",
-      dl: "https://ceejvfx.github.io/ziprar/",
-      dlLabel: "Get ZipRAR",
-      repo: "https://github.com/ceejvfx/ziprar",
-      shots: ["apps/ziprar-shot.webp", "apps/ziprar-shot2.webp"],
-      about: "ZipRAR by CJVFX is my free archiver for Windows 7-11 and Linux. It opens RAR, ZIP, 7z, TAR, GZ, BZ2 and XZ files in a layout WinRAR users already know — menu bar, toolbar, file list, right-click Extract Here — with a modern Windows 11 Fluent look, light and dark themes, and one-click updates. It carries my Android superpowers to desktop: low-space extraction that shrinks the ZIP as files come out, Game Pack backups with SHA-256 verification, a duplicate scan using my exact Dupe rule, and send-to-phone over WiFi with a QR code.",
-      why: [
-        "Familiar, not confusing: the same layout and words as WinRAR, so there is nothing new to learn — just a modern 2026 look and real updates.",
-        "Extract even when your disk is almost full: low-space mode frees space as each file is extracted and checked, like Hatch on Android.",
-        "Game Pack backups with SHA-256 verification, a Dupe scan for exact copies, and send-to-phone over WiFi with a QR code.",
-        "Free and lightweight: a ~6 MB installer, works fully offline, no ads, no accounts. Downloads are counted automatically by GitHub."
-      ],
-      how: [
-        "Download ZipRAR for Windows or Linux from the ZipRAR website and install it.",
-        "Double-click any ZIP, RAR or 7z file, or right-click it in Explorer and choose a ZipRAR option like Extract Here.",
-        "To make an archive, select files and choose Add to archive — ZIP and 7z, with password and split options.",
-        "Turn on low-space mode in Settings when your disk is nearly full, and let the app shrink the ZIP as it extracts.",
-        "When an update is ready, the app shows an Update available badge — one click installs it."
-      ]
     }
   };
   window.CJD_APPS = APPS;
@@ -681,7 +657,7 @@
     document.getElementById('appModalX').focus();
   }
   Object.keys(APPS).forEach(function(key){
-    if(key === 'hub' || key === 'ziprar') return;
+    if(key === 'hub') return;
     var d = APPS[key];
     var row = document.createElement('button');
     row.type = 'button';
@@ -1014,8 +990,8 @@
     }
     totalEl.textContent = total.toLocaleString();
     if(note) note.textContent = live
-      ? 'Live count from GitHub release downloads (all versions).'
-      : 'Count from GitHub release downloads (all versions).';
+      ? 'Live count from GitHub release downloads — Android apps + ZipRAR desktop (all versions).'
+      : 'Count from GitHub release downloads — Android apps + ZipRAR desktop (all versions).';
   }
   var fallback = {};
   APPS.forEach(function(a){ fallback[a.key] = a.fallback; });
@@ -1116,7 +1092,8 @@
       .then(function(r){ if(!r.ok) throw new Error('ziprar'); return r.json(); })
       .then(function(rel){
         var tag = (rel && rel.tag_name) ? String(rel.tag_name).replace(/^v/, '') : '';
-        if(tag) setVer('ziprar', tag, null);
+        var zv = document.getElementById('ziprarVer');
+        if(tag && zv) zv.textContent = 'v' + tag;
       })
       .catch(function(){ /* static label stays */ });
   }catch(e){}

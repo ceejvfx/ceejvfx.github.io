@@ -88,7 +88,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('cjd-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=menufix1">
+<link rel="stylesheet" href="style.css?v=desktop1">
 </head>
 <body>
 
@@ -401,12 +401,12 @@
     </div>
   </div>
   <div class="apps-block rv">
-    <h3 class="apps-title">My Apps — free to download</h3>
-    <p class="apps-sub">All seven of my Android apps are here — download any of them directly, or get the CJ Hub to browse, install and update them all from one place. Plus ZipRAR, my free archiver for Windows and Linux. Swipe, drag, or use the arrows to browse them cover-flow style — tap the front card to see screenshots, what it does, and how to use it.</p>
+    <h3 class="apps-title">My Android Apps — free to download</h3>
+    <p class="apps-sub">All seven of my Android apps are here — download any of them directly, or get the CJ Hub to browse, install and update them all from one place. Swipe, drag, or use the arrows to browse them cover-flow style — tap the front card to see screenshots, what it does, and how to use it. My desktop app for Windows and Linux is in its own section below.</p>
     <div class="dl-counter rv" id="dlCounter" aria-live="polite">
-      <div class="dl-total"><span class="dl-num" id="dlTotal">281</span><span class="dl-lbl">downloads<br>from GitHub releases</span></div>
+      <div class="dl-total"><span class="dl-num" id="dlTotal">281</span><span class="dl-lbl">total downloads<br>Android + desktop</span></div>
       <div class="dl-apps" id="dlApps"></div>
-      <p class="dl-note" id="dlNote">Live count from GitHub release downloads (all versions).</p>
+      <p class="dl-note" id="dlNote">Live count from GitHub release downloads — Android apps + ZipRAR desktop (all versions).</p>
     </div>
     <div class="apps-grid">
       <div class="app-card" data-app="hub" tabindex="0" role="button" aria-label="CJ Hub — see details">
@@ -465,16 +465,40 @@
         <a class="btn btn-red dl-btn" href="https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.29/Wake.apk">Download APK</a>
         </div>
       </div>
-      <div class="app-card" data-app="ziprar" tabindex="0" role="button" aria-label="ZipRAR by CJVFX — see details">
-        <div class="app-card-head"><img class="app-shot app-banner" src="apps/ziprar-shot.webp" alt="ZipRAR by CJVFX main window"></div>
-        <div class="app-card-body">
-        <div class="app-card-title"><img class="app-ico" src="apps/ziprar.png" alt="ZipRAR by CJVFX icon" width="34" height="34"><h4>ZipRAR by CJVFX</h4><span class="app-ver">v0.1.0</span><span class="app-badge">Windows &amp; Linux</span></div>
-        <p>Free RAR, ZIP and 7z archiver for Windows 7–11 and Linux — familiar WinRAR-style layout, low-space extraction, Game Pack backups, send-to-phone, and one-click updates.</p>
-        <a class="btn btn-red dl-btn" href="https://ceejvfx.github.io/ziprar/" target="_blank" rel="noopener">Get ZipRAR</a>
-        </div>
-      </div>
     </div>
-    <p class="apps-note">All seven Android apps are free, lightweight, offline-first (core features work without internet), with dark mode and haptic feedback, and work on Android 8.0 and up. Gx Galaxy is still in development — an early build, free to try. ZipRAR brings the same ideas to desktop: a free, lightweight archiver for Windows 7–11 and Linux with automatic download counting and one-click updates. Source code lives on my <a href="https://github.com/ceejvfx" target="_blank" rel="noopener">GitHub</a>. Read the <a href="privacy.html">privacy policy for all seven Android apps</a> — no accounts, no ads, no analytics.</p>
+    <p class="apps-note">All seven Android apps are free, lightweight, offline-first (core features work without internet), with dark mode and haptic feedback, and work on Android 8.0 and up. Gx Galaxy is still in development — an early build, free to try. Source code lives on my <a href="https://github.com/ceejvfx" target="_blank" rel="noopener">GitHub</a>. Read the <a href="privacy.html">privacy policy for all seven Android apps</a> — no accounts, no ads, no analytics.</p>
+  </div>
+  <div class="desktop-block rv" id="desktopApps">
+    <h3 class="apps-title">Desktop Apps — Windows &amp; Linux</h3>
+    <p class="apps-sub">Separate from my Android apps: software for your computer.</p>
+    <div class="desktop-card">
+      <div class="desktop-brand">
+        <img class="desktop-logo" src="apps/ziprar.png" alt="ZipRAR logo" width="84" height="84">
+        <div class="desktop-wordmark">
+          <h4>ZipRAR</h4>
+          <span class="desktop-by">by CJVFX</span>
+        </div>
+        <span class="app-ver" id="ziprarVer">v0.1.0</span>
+        <span class="app-badge">Windows &amp; Linux</span>
+      </div>
+      <p class="desktop-desc">Free RAR, ZIP &amp; 7z archiver for Windows 7–11 and Linux — familiar layout, low-space extraction, Game Pack backups, one-click updates.</p>
+      <div class="desktop-feats">
+        <span>Low-space extraction</span>
+        <span>Game Pack backups</span>
+        <span>Send to phone</span>
+        <span>One-click updates</span>
+      </div>
+      <div class="desktop-actions">
+        <a class="btn btn-red" href="https://github.com/ceejvfx/ziprar/releases/latest" target="_blank" rel="noopener">Download for Windows</a>
+        <a class="btn btn-red" href="https://github.com/ceejvfx/ziprar/releases/latest" target="_blank" rel="noopener">Download for Linux</a>
+        <a class="btn btn-ghost" href="https://ceejvfx.github.io/ziprar/" target="_blank" rel="noopener">ZipRAR website</a>
+        <a class="btn btn-ghost" href="https://github.com/ceejvfx/ziprar" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <figure class="desktop-shot">
+        <img src="apps/ziprar-shot.webp" alt="ZipRAR main window" loading="lazy">
+        <figcaption>ZipRAR on Windows — familiar archiver layout, modern Fluent look.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -714,6 +738,6 @@
   </div>
 </div>
 
-<script src="script.js?v=ziprar1"></script>
+<script src="script.js?v=desktop1"></script>
 </body>
 </html>

@@ -390,10 +390,10 @@
   var APPS = {
     hub: {
       name: "CJ Hub",
-      ver: "0.21",
+      ver: "0.22",
       tag: "All of CJVFX's apps in one place.",
       ico: "apps/cjhub.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.21/CJHub.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.22/CJHub.apk",
       repo: "https://github.com/ceejvfx/cjhub",
       video: "apps/ads/hub-ad.mp4",
       shots: ["apps/shots/hub-1.png", "apps/shots/hub-2.png", "apps/shots/hub-3.png", "apps/shots/hub-4.png"],
@@ -412,10 +412,10 @@
     },
     hatch: {
       name: "Hatch by CJVFX",
-      ver: "0.14",
+      ver: "0.15",
       tag: "Open big ZIP files, even with almost no free space.",
       ico: "apps/hatch.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.14/Hatch.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.15/Hatch.apk",
       repo: "https://github.com/ceejvfx/hatch",
       video: "apps/ads/hatch-ad.mp4",
       shots: ["apps/shots/hatch-1.png", "apps/shots/hatch-2.png"],
@@ -438,10 +438,10 @@
     },
     pack: {
       name: "Pack by CJVFX",
-      ver: "0.14",
+      ver: "0.15",
       tag: "Pack a game's files into one shareable file — no re-downloading.",
       ico: "apps/pack.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.14/Pack.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.15/Pack.apk",
       repo: "https://github.com/ceejvfx/pack",
       video: "apps/ads/pack-ad.mp4",
       shots: ["apps/shots/pack-1.png", "apps/shots/pack-2.png", "apps/shots/pack-3.png", "apps/shots/pack-4.png", "apps/shots/pack-5.png", "apps/shots/pack-6.png"],
@@ -464,10 +464,10 @@
     },
     ktask: {
       name: "K-Task by CJVFX",
-      ver: "0.16",
+      ver: "0.17",
       tag: "Put background apps to sleep and keep your phone fast.",
       ico: "apps/ktask.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.16/KTask.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.17/KTask.apk",
       repo: "https://github.com/ceejvfx/ktask",
       video: "apps/ads/ktask-ad.mp4",
       shots: ["apps/shots/ktask-1.png", "apps/shots/ktask-2.png", "apps/shots/ktask-3.png"],
@@ -489,10 +489,10 @@
     },
     gx: {
       name: "Gx Galaxy",
-      ver: "0.20",
+      ver: "0.21",
       tag: "Your own game space — boost, an in-game bar, and a console lobby. In development — free to try.",
       ico: "apps/gxgalaxy.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.20/GxGalaxy.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.21/GxGalaxy.apk",
       repo: "https://github.com/ceejvfx/gxgalaxy",
       video: "apps/ads/gx-ad.mp4",
       about: "In development — early build, free to try. Gx Galaxy is my own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
@@ -512,10 +512,10 @@
     },
     dupe: {
       name: "Dupe by CJVFX",
-      ver: "0.18",
+      ver: "0.19",
       tag: "Find exact copies of the same file and remove the extras safely.",
       ico: "apps/dupe.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.18/Dupe.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.19/Dupe.apk",
       repo: "https://github.com/ceejvfx/dupe",
       video: "apps/ads/dupe-ad.mp4",
       about: "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
@@ -535,10 +535,10 @@
     },
     wake: {
       name: "Wake by CJVFX",
-      ver: "0.27",
+      ver: "0.29",
       tag: "Wake up at your stop — sleep on the ride, never past it.",
       ico: "apps/wake.png",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.27/Wake.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.29/Wake.apk",
       repo: "https://github.com/ceejvfx/wake",
       video: "apps/ads/wake-ad.mp4",
       about: "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, a tilted heading-up navigation view like Google Maps with an arrow puck (floating window included), and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
@@ -555,8 +555,33 @@
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place or a whole Philippine region; choose your GPS update interval (Auto or 1/3/5/10/30 seconds); or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ]
+    },
+    ziprar: {
+      name: "ZipRAR by CJVFX",
+      ver: "0.1.0",
+      tag: "Free RAR, ZIP and 7z archiver for Windows and Linux.",
+      ico: "apps/ziprar.png",
+      dl: "https://ceejvfx.github.io/ziprar/",
+      dlLabel: "Get ZipRAR",
+      repo: "https://github.com/ceejvfx/ziprar",
+      shots: ["apps/ziprar-shot.webp", "apps/ziprar-shot2.webp"],
+      about: "ZipRAR by CJVFX is my free archiver for Windows 7-11 and Linux. It opens RAR, ZIP, 7z, TAR, GZ, BZ2 and XZ files in a layout WinRAR users already know — menu bar, toolbar, file list, right-click Extract Here — with a modern Windows 11 Fluent look, light and dark themes, and one-click updates. It carries my Android superpowers to desktop: low-space extraction that shrinks the ZIP as files come out, Game Pack backups with SHA-256 verification, a duplicate scan using my exact Dupe rule, and send-to-phone over WiFi with a QR code.",
+      why: [
+        "Familiar, not confusing: the same layout and words as WinRAR, so there is nothing new to learn — just a modern 2026 look and real updates.",
+        "Extract even when your disk is almost full: low-space mode frees space as each file is extracted and checked, like Hatch on Android.",
+        "Game Pack backups with SHA-256 verification, a Dupe scan for exact copies, and send-to-phone over WiFi with a QR code.",
+        "Free and lightweight: a ~6 MB installer, works fully offline, no ads, no accounts. Downloads are counted automatically by GitHub."
+      ],
+      how: [
+        "Download ZipRAR for Windows or Linux from the ZipRAR website and install it.",
+        "Double-click any ZIP, RAR or 7z file, or right-click it in Explorer and choose a ZipRAR option like Extract Here.",
+        "To make an archive, select files and choose Add to archive — ZIP and 7z, with password and split options.",
+        "Turn on low-space mode in Settings when your disk is nearly full, and let the app shrink the ZIP as it extracts.",
+        "When an update is ready, the app shows an Update available badge — one click installs it."
+      ]
     }
   };
+  window.CJD_APPS = APPS;
   var modal = document.getElementById('appModal');
   if(!modal) return;
   var box = modal.querySelector('.box');
@@ -612,7 +637,7 @@
     fillList(whyEl, d.why);
     fillList(howEl, d.how);
     dlEl.href = d.dl;
-    dlEl.textContent = 'Download APK' + (d.ver ? ' · v' + d.ver : '');
+    dlEl.textContent = (d.dlLabel || 'Download APK') + (d.ver ? ' · v' + d.ver : '');
     if(repoEl){ repoEl.href = d.repo || '#'; repoEl.hidden = !d.repo; }
     var isHub = (key === 'hub');
     insideEl.hidden = !isHub;
@@ -656,7 +681,7 @@
     document.getElementById('appModalX').focus();
   }
   Object.keys(APPS).forEach(function(key){
-    if(key === 'hub') return;
+    if(key === 'hub' || key === 'ziprar') return;
     var d = APPS[key];
     var row = document.createElement('button');
     row.type = 'button';
@@ -950,7 +975,10 @@
     {key:'dupe', name:'Dupe', icon:'apps/dupe.png', fallback:24},
     {key:'gx', name:'Gx Galaxy', icon:'apps/gxgalaxy.png', fallback:22}
   ];
+  var ziprarCount = null;
+  var lastCounts = null, lastLive = false;
   function renderCounts(counts, live){
+    lastCounts = counts; lastLive = live;
     var totalEl = document.getElementById('dlTotal');
     var wrap = document.getElementById('dlApps');
     var note = document.getElementById('dlNote');
@@ -971,10 +999,23 @@
       chip.appendChild(b);
       wrap.appendChild(chip);
     });
+    if(ziprarCount !== null){
+      total += ziprarCount;
+      var zchip = document.createElement('span');
+      zchip.className = 'dl-app';
+      var zimg = document.createElement('img');
+      zimg.src = 'apps/ziprar.png'; zimg.alt = ''; zimg.width = 26; zimg.height = 26; zimg.loading = 'lazy';
+      zchip.appendChild(zimg);
+      zchip.appendChild(document.createTextNode('ZipRAR '));
+      var zb = document.createElement('b');
+      zb.textContent = ziprarCount.toLocaleString();
+      zchip.appendChild(zb);
+      wrap.appendChild(zchip);
+    }
     totalEl.textContent = total.toLocaleString();
     if(note) note.textContent = live
-      ? 'Live count from GitHub release downloads (all versions, APK files only).'
-      : 'Count from GitHub release downloads (all versions, APK files only).';
+      ? 'Live count from GitHub release downloads (all versions).'
+      : 'Count from GitHub release downloads (all versions).';
   }
   var fallback = {};
   APPS.forEach(function(a){ fallback[a.key] = a.fallback; });
@@ -1013,5 +1054,70 @@
         })
         .catch(function(){ /* keep fallback snapshot */ });
     }
+  }catch(e){}
+  try{
+    fetch('https://api.github.com/repos/ceejvfx/ziprar/releases?per_page=100')
+      .then(function(r){ if(!r.ok) throw new Error('github'); return r.json(); })
+      .then(function(releases){
+        var n = 0;
+        releases.forEach(function(rel){
+          (rel.assets || []).forEach(function(asset){ n += (asset.download_count || 0); });
+        });
+        ziprarCount = n;
+        if(lastCounts) renderCounts(lastCounts, true);
+      })
+      .catch(function(){
+        fetch('https://raw.githubusercontent.com/ceejvfx/ziprar/main/stats/downloads.json')
+          .then(function(r){ if(!r.ok) throw new Error('stats'); return r.json(); })
+          .then(function(st){
+            if(typeof st.total === 'number'){
+              ziprarCount = st.total;
+              if(lastCounts) renderCounts(lastCounts, true);
+            }
+          })
+          .catch(function(){ /* ZipRAR chip stays hidden */ });
+      });
+  }catch(e){}
+})();
+
+/* Self-updating app versions: catalogue (Android) + ZipRAR latest release */
+(function(){
+  var MAP = {hub:'ziijhayhub', hatch:'ziijhayhatch', pack:'ziijhaypack', ktask:'ktaskzj', gx:'gxgalaxy', dupe:'ziijhaydupe', wake:'ziijhaywake'};
+  function setVer(key, ver, url){
+    try{
+      var card = document.querySelector('.app-card[data-app="' + key + '"]');
+      if(card){
+        var v = card.querySelector('.app-ver');
+        if(v && ver) v.textContent = 'v' + ver;
+        var b = card.querySelector('.dl-btn');
+        if(b && url) b.href = url;
+      }
+      if(window.CJD_APPS && window.CJD_APPS[key]){
+        if(ver) window.CJD_APPS[key].ver = ver;
+        if(url) window.CJD_APPS[key].dl = url;
+      }
+    }catch(e){}
+  }
+  try{
+    fetch('https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/catalogue.json')
+      .then(function(r){ if(!r.ok) throw new Error('catalogue'); return r.json(); })
+      .then(function(cat){
+        var byId = {};
+        (cat.apps || []).forEach(function(a){ if(a && a.id) byId[a.id] = a; });
+        Object.keys(MAP).forEach(function(key){
+          var a = byId[MAP[key]];
+          if(a) setVer(key, a.versionName, a.downloadUrl);
+        });
+      })
+      .catch(function(){ /* static labels stay */ });
+  }catch(e){}
+  try{
+    fetch('https://api.github.com/repos/ceejvfx/ziprar/releases/latest')
+      .then(function(r){ if(!r.ok) throw new Error('ziprar'); return r.json(); })
+      .then(function(rel){
+        var tag = (rel && rel.tag_name) ? String(rel.tag_name).replace(/^v/, '') : '';
+        if(tag) setVer('ziprar', tag, null);
+      })
+      .catch(function(){ /* static label stays */ });
   }catch(e){}
 })();

@@ -522,3 +522,9 @@ html[data-theme="light"] .card,html[data-theme="light"] .app-card,html[data-them
 @media(prefers-reduced-motion:reduce){.loader-mascot img,.loader-shadow{animation:none}}
 #loader>*{flex:none}
 #loader .mark{font-size:clamp(52px,10vw,104px)}
+
+/* InstallFix card demo video (click-to-play, loads on tap only) */
+.cf-vid-head{position:relative}
+.cf-vid-play{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:9px;background:rgba(10,10,14,.78);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 18px;font:700 13px 'Inter',sans-serif;letter-spacing:.04em;cursor:pointer}
+.cf-vid-tri{width:0;height:0;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.cf-vid-el{width:100%;height:100%;object-fit:cover;display:block;background:#000}

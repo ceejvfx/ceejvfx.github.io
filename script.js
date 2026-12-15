@@ -563,6 +563,8 @@
       ico: "apps/installfix.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix.apk",
       repo: "https://github.com/ceejvfx/installfix",
+      video: "apps/ads/installfix-ad.mp4",
+      shots: ["apps/installfix-poster.webp"],
       about: "InstallFix by CJVFX fixes APK installs that fail with vague errors like \u201cApp not installed as package appears to be invalid.\u201d Pick an APK and InstallFix diagnoses the real cause — a split APK installed alone, a broken signature, a downgrade, a signature conflict, an ABI or Android-version mismatch, or a corrupted download — then does everything it can to fix it and install: assembling split sets, re-signing broken packages, and installing silently through Shizuku or root when available, with live progress in your notifications even while you use other apps.",
       why: [
         "Real answers, not vague errors: InstallFix names the exact cause behind \u201cappears to be invalid\u201d and shows what it found, step by step.",
@@ -915,6 +917,22 @@
       entries.forEach(function(en){ wrap.classList.toggle('cf-live', en.isIntersecting); });
     }, {rootMargin: '120px'}).observe(wrap);
   } else { wrap.classList.add('cf-live'); }
+  /* InstallFix card: click-to-play demo in the card head (loads only on tap) */
+  wrap.querySelectorAll('.cf-vid-play').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var head = btn.closest('.cf-vid-head');
+      if(!head) return;
+      var v = document.createElement('video');
+      v.src = btn.getAttribute('data-video');
+      v.poster = 'apps/installfix-banner.webp';
+      v.controls = true; v.playsInline = true; v.autoplay = true;
+      v.className = 'cf-vid-el';
+      head.innerHTML = '';
+      head.appendChild(v);
+      var p = v.play(); if(p && p.catch) p.catch(function(){});
+    });
+  });
   render(active);
   syncMeta();
 })();

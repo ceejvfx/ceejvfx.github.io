@@ -535,10 +535,10 @@
     },
     wake: {
       name: "Wake by CJVFX",
-      ver: "0.29",
+      ver: "0.30",
       tag: "Wake up at your stop — sleep on the ride, never past it.",
       ico: "apps/wake.webp",
-      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.29/Wake.apk",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.30/Wake.apk",
       repo: "https://github.com/ceejvfx/wake",
       video: "apps/ads/wake-ad.mp4",
       about: "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, a tilted heading-up navigation view like Google Maps with an arrow puck (floating window included), and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
@@ -577,6 +577,27 @@
         "Tap Fix & Install. InstallFix runs the whole fix chain automatically and shows every step live.",
         "For silent installs, grant Shizuku permission when asked, or allow root access — InstallFix shows which path it will use before it starts.",
         "Leave the app if you like: progress continues in a notification, and the completion notification lets you open the installed app or view the full report."
+      ]
+    },
+    sukibasket: {
+      name: "Suki Basket",
+      ver: "1.2",
+      tag: "Groceries within budget, suki — development preview.",
+      ico: "apps/sukibasket.webp",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/sukibasket-v1.2-preview/SukiBasket.apk",
+      repo: "https://github.com/ceejvfx",
+      about: "Suki Basket is a budget grocery planner built for the Philippines, currently in development. Set your budget, pick your market — palengke, supermarket, or sari-sari — and Suki Basket builds a full grocery basket that never goes over your budget, with real market prices and ulam ideas from the items you bought. This is a development preview build (v1.2): free to try while the app is being finished.",
+      why: [
+        "The basket never exceeds your budget: type an amount and Suki Basket builds a complete grocery list that stays under it, to the centavo.",
+        "Real Philippine market data: palengke prices from official daily price monitoring, with your own suki price edits always winning.",
+        "Ulam ideas from your basket: after shopping, mark what you bought and see which dishes you can cook, with difficulty and time filters.",
+        "Fully offline-first: everything works without internet; going online only fetches fresher prices and more dish ideas."
+      ],
+      how: [
+        "Type your budget (or tap a preset), then pick your market.",
+        "Review the auto-built basket — adjust any quantity in kilos, grams, or pieces and watch the total update live.",
+        "Open Ulam ideas to see the dishes your basket covers, then use the market list while you shop and check items off.",
+        "After shopping, mark what you bought in What can I cook? to see matching dishes. Note: this is a development preview, so expect changes in later builds."
       ]
     }
   };

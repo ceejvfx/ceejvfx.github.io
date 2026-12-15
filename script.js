@@ -946,7 +946,7 @@
       if(!head) return;
       var v = document.createElement('video');
       v.src = btn.getAttribute('data-video');
-      v.poster = 'apps/installfix-banner.webp';
+      v.poster = 'apps/installfix-poster.webp';
       v.controls = true; v.playsInline = true; v.autoplay = true;
       v.className = 'cf-vid-el';
       head.innerHTML = '';

@@ -392,11 +392,11 @@
       name: "CJ Hub",
       ver: "0.22",
       tag: "All of CJVFX's apps in one place.",
-      ico: "apps/cjhub.png",
+      ico: "apps/cjhub.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.22/CJHub.apk",
       repo: "https://github.com/ceejvfx/cjhub",
       video: "apps/ads/hub-ad.mp4",
-      shots: ["apps/shots/hub-1.png", "apps/shots/hub-2.png", "apps/shots/hub-3.png", "apps/shots/hub-4.png"],
+      shots: ["apps/shots/hub-1.webp", "apps/shots/hub-2.webp", "apps/shots/hub-3.webp", "apps/shots/hub-4.webp"],
       about: "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
       why: [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
@@ -414,11 +414,11 @@
       name: "Hatch by CJVFX",
       ver: "0.15",
       tag: "Open big ZIP files, even with almost no free space.",
-      ico: "apps/hatch.png",
+      ico: "apps/hatch.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.15/Hatch.apk",
       repo: "https://github.com/ceejvfx/hatch",
       video: "apps/ads/hatch-ad.mp4",
-      shots: ["apps/shots/hatch-1.png", "apps/shots/hatch-2.png"],
+      shots: ["apps/shots/hatch-1.webp", "apps/shots/hatch-2.webp"],
       about: "Hatch by CJVFX opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. Hatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
       why: [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
@@ -440,11 +440,11 @@
       name: "Pack by CJVFX",
       ver: "0.15",
       tag: "Pack a game's files into one shareable file — no re-downloading.",
-      ico: "apps/pack.png",
+      ico: "apps/pack.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.15/Pack.apk",
       repo: "https://github.com/ceejvfx/pack",
       video: "apps/ads/pack-ad.mp4",
-      shots: ["apps/shots/pack-1.png", "apps/shots/pack-2.png", "apps/shots/pack-3.png", "apps/shots/pack-4.png", "apps/shots/pack-5.png", "apps/shots/pack-6.png"],
+      shots: ["apps/shots/pack-1.webp", "apps/shots/pack-2.webp", "apps/shots/pack-3.webp", "apps/shots/pack-4.webp", "apps/shots/pack-5.webp", "apps/shots/pack-6.webp"],
       about: "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
       why: [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
@@ -466,11 +466,11 @@
       name: "K-Task by CJVFX",
       ver: "0.17",
       tag: "Put background apps to sleep and keep your phone fast.",
-      ico: "apps/ktask.png",
+      ico: "apps/ktask.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.17/KTask.apk",
       repo: "https://github.com/ceejvfx/ktask",
       video: "apps/ads/ktask-ad.mp4",
-      shots: ["apps/shots/ktask-1.png", "apps/shots/ktask-2.png", "apps/shots/ktask-3.png"],
+      shots: ["apps/shots/ktask-1.webp", "apps/shots/ktask-2.webp", "apps/shots/ktask-3.webp"],
       about: "K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
       why: [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
@@ -491,7 +491,7 @@
       name: "Gx Galaxy",
       ver: "0.21",
       tag: "Your own game space — boost, an in-game bar, and a console lobby. In development — free to try.",
-      ico: "apps/gxgalaxy.png",
+      ico: "apps/gxgalaxy.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.21/GxGalaxy.apk",
       repo: "https://github.com/ceejvfx/gxgalaxy",
       video: "apps/ads/gx-ad.mp4",
@@ -514,7 +514,7 @@
       name: "Dupe by CJVFX",
       ver: "0.19",
       tag: "Find exact copies of the same file and remove the extras safely.",
-      ico: "apps/dupe.png",
+      ico: "apps/dupe.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.19/Dupe.apk",
       repo: "https://github.com/ceejvfx/dupe",
       video: "apps/ads/dupe-ad.mp4",
@@ -537,7 +537,7 @@
       name: "Wake by CJVFX",
       ver: "0.29",
       tag: "Wake up at your stop — sleep on the ride, never past it.",
-      ico: "apps/wake.png",
+      ico: "apps/wake.webp",
       dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.29/Wake.apk",
       repo: "https://github.com/ceejvfx/wake",
       video: "apps/ads/wake-ad.mp4",
@@ -554,6 +554,27 @@
         "Sleep. Wake checks your GPS in the background — rarely while you are far away, more often as you get close, to save battery. The trip map follows the real road route when online, with a turn-by-turn banner and steps.",
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place or a whole Philippine region; choose your GPS update interval (Auto or 1/3/5/10/30 seconds); or turn on the auto-start watch so trips start by themselves when you seem to be riding."
+      ]
+    },
+    installfix: {
+      name: "InstallFix by CJVFX",
+      ver: "0.1",
+      tag: "Fix failed APK installs — silent install via Shizuku or root.",
+      ico: "apps/installfix.webp",
+      dl: "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix.apk",
+      repo: "https://github.com/ceejvfx/installfix",
+      about: "InstallFix by CJVFX fixes APK installs that fail with vague errors like \u201cApp not installed as package appears to be invalid.\u201d Pick an APK and InstallFix diagnoses the real cause — a split APK installed alone, a broken signature, a downgrade, a signature conflict, an ABI or Android-version mismatch, or a corrupted download — then does everything it can to fix it and install: assembling split sets, re-signing broken packages, and installing silently through Shizuku or root when available, with live progress in your notifications even while you use other apps.",
+      why: [
+        "Real answers, not vague errors: InstallFix names the exact cause behind \u201cappears to be invalid\u201d and shows what it found, step by step.",
+        "One-tap Fix & Install: split sets are assembled, broken signatures re-signed, and the fastest install path is chosen automatically — silent via Shizuku, silent via root, or the standard installer.",
+        "Installs run in the background with a progress notification, so a 3 GB game keeps installing while you do other things.",
+        "Honest limits: a truncated or corrupted download cannot be repaired, and InstallFix says so plainly instead of pretending. Uninstalling an old app to resolve a signature conflict always asks you first, because that deletes the old app's data."
+      ],
+      how: [
+        "Tap Pick an APK (or open an .apk file with InstallFix) and read the diagnosis card — green, amber, and red rows explain each check.",
+        "Tap Fix & Install. InstallFix runs the whole fix chain automatically and shows every step live.",
+        "For silent installs, grant Shizuku permission when asked, or allow root access — InstallFix shows which path it will use before it starts.",
+        "Leave the app if you like: progress continues in a notification, and the completion notification lets you open the installed app or view the full report."
       ]
     }
   };
@@ -765,15 +786,18 @@
   function setBackdrop(src){
     if(!src || src === bdSrc) return;
     bdSrc = src;
-    bdBack.style.backgroundImage = 'url("' + src + '")';
+    bdBack.style.backgroundImage = 'url("' + src.replace(/\.[a-z]+$/i, '-bg.webp') + '")';
     bdBack.classList.add('on');
     bdFront.classList.remove('on');
     var t = bdFront; bdFront = bdBack; bdBack = t;
   }
+  var spCache = 0;
   function spacing(){
+    if(spCache) return spCache;
     var w = cards[0].offsetWidth || 320;
     var ww = wrap.clientWidth || w;
-    return Math.max(110, Math.min(w * 0.64, ww * (ww < 640 ? 0.40 : 0.30)));
+    spCache = Math.max(110, Math.min(w * 0.64, ww * (ww < 640 ? 0.40 : 0.30)));
+    return spCache;
   }
   function render(p){
     var sp = spacing();
@@ -787,8 +811,10 @@
       var scale = 1 - Math.min(a,3) * 0.11;
       var blur = Math.min(a * 1.7, 4.5);
       var bright = 1 - Math.min(a,3) * 0.16;
-      card.style.transform = 'translateX(' + x.toFixed(1) + 'px) translateZ(' + (-a*90).toFixed(1) + 'px) rotateY(' + rot.toFixed(1) + 'deg) scale(' + scale.toFixed(3) + ')';
-      card.style.filter = a < 0.02 ? 'none' : 'blur(' + blur.toFixed(2) + 'px) brightness(' + bright.toFixed(2) + ')';
+      var tStr = 'translateX(' + x.toFixed(1) + 'px) translateZ(' + (-a*90).toFixed(1) + 'px) rotateY(' + rot.toFixed(1) + 'deg) scale(' + scale.toFixed(3) + ')';
+      if(card._cfT !== tStr){ card._cfT = tStr; card.style.transform = tStr; }
+      var fStr = a < 0.02 ? 'none' : 'blur(' + blur.toFixed(2) + 'px) brightness(' + bright.toFixed(2) + ')';
+      if(card._cfF !== fStr){ card._cfF = fStr; card.style.filter = fStr; }
       card.style.opacity = a > 3.4 ? '0' : String(1 - Math.max(0,a-2.4)*0.55);
       card.style.zIndex = String(30 - Math.round(a*4));
       card.style.pointerEvents = a > 3.4 ? 'none' : 'auto';
@@ -845,11 +871,12 @@
     dragging=true; moved=0; startX=e.clientX; startPos=active; pid=e.pointerId;
     grid.classList.add('dragging');
   });
+  var dragRaf = 0;
   grid.addEventListener('pointermove',function(e){
     if(!dragging || e.pointerId!==pid) return;
     var dx=e.clientX-startX; moved=dx;
-    if(Math.abs(dx)>4){
-      render(startPos - dx/spacing());
+    if(Math.abs(dx)>4 && !dragRaf){
+      dragRaf = requestAnimationFrame(function(){ dragRaf = 0; render(startPos - moved/spacing()); });
     }
   });
   function endDrag(e){
@@ -878,7 +905,16 @@
     go(active + (e.deltaX>0?1:-1));
     setTimeout(function(){ wheelLock=false; },420);
   },{passive:false});
-  window.addEventListener('resize',function(){ render(active); });
+  var rsT = 0;
+  window.addEventListener('resize',function(){
+    clearTimeout(rsT);
+    rsT = setTimeout(function(){ spCache = 0; render(active); }, 150);
+  }, {passive: true});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ wrap.classList.toggle('cf-live', en.isIntersecting); });
+    }, {rootMargin: '120px'}).observe(wrap);
+  } else { wrap.classList.add('cf-live'); }
   render(active);
   syncMeta();
 })();
@@ -943,13 +979,14 @@
   });
 
   var APPS = [
-    {key:'hub', name:'CJ Hub', icon:'apps/cjhub.png', fallback:74},
-    {key:'wake', name:'Wake', icon:'apps/wake.png', fallback:57},
-    {key:'hatch', name:'Hatch', icon:'apps/hatch.png', fallback:36},
-    {key:'pack', name:'Pack', icon:'apps/pack.png', fallback:36},
-    {key:'ktask', name:'K-Task', icon:'apps/ktask.png', fallback:32},
-    {key:'dupe', name:'Dupe', icon:'apps/dupe.png', fallback:24},
-    {key:'gx', name:'Gx Galaxy', icon:'apps/gxgalaxy.png', fallback:22}
+    {key:'hub', name:'CJ Hub', icon:'apps/cjhub.webp', fallback:74},
+    {key:'wake', name:'Wake', icon:'apps/wake.webp', fallback:57},
+    {key:'hatch', name:'Hatch', icon:'apps/hatch.webp', fallback:36},
+    {key:'pack', name:'Pack', icon:'apps/pack.webp', fallback:36},
+    {key:'ktask', name:'K-Task', icon:'apps/ktask.webp', fallback:32},
+    {key:'dupe', name:'Dupe', icon:'apps/dupe.webp', fallback:24},
+    {key:'gx', name:'Gx Galaxy', icon:'apps/gxgalaxy.webp', fallback:22},
+    {key:'installfix', name:'InstallFix', icon:'apps/installfix.webp', fallback:0}
   ];
   var ziprarCount = null;
   var lastCounts = null, lastLive = false;
@@ -980,7 +1017,7 @@
       var zchip = document.createElement('span');
       zchip.className = 'dl-app';
       var zimg = document.createElement('img');
-      zimg.src = 'apps/ziprar.png'; zimg.alt = ''; zimg.width = 26; zimg.height = 26; zimg.loading = 'lazy';
+      zimg.src = 'apps/ziprar.webp'; zimg.alt = ''; zimg.width = 26; zimg.height = 26; zimg.loading = 'lazy';
       zchip.appendChild(zimg);
       zchip.appendChild(document.createTextNode('ZipRAR '));
       var zb = document.createElement('b');
@@ -1087,14 +1124,22 @@
       })
       .catch(function(){ /* static labels stay */ });
   }catch(e){}
+  function setZipVer(tag){
+    var zv = document.getElementById('ziprarVer');
+    if(tag && zv) zv.textContent = 'v' + String(tag).replace(/^v/, '');
+  }
   try{
-    fetch('https://api.github.com/repos/ceejvfx/ziprar/releases/latest')
-      .then(function(r){ if(!r.ok) throw new Error('ziprar'); return r.json(); })
-      .then(function(rel){
-        var tag = (rel && rel.tag_name) ? String(rel.tag_name).replace(/^v/, '') : '';
-        var zv = document.getElementById('ziprarVer');
-        if(tag && zv) zv.textContent = 'v' + tag;
+    fetch('https://raw.githubusercontent.com/ceejvfx/ziprar/main/stats/downloads.json')
+      .then(function(r){ if(!r.ok) throw new Error('stats'); return r.json(); })
+      .then(function(st){
+        if(st && st.latest && st.latest.version) setZipVer(st.latest.version);
+        else throw new Error('stats');
       })
-      .catch(function(){ /* static label stays */ });
+      .catch(function(){
+        fetch('https://api.github.com/repos/ceejvfx/ziprar/releases/latest')
+          .then(function(r){ if(!r.ok) throw new Error('ziprar'); return r.json(); })
+          .then(function(rel){ setZipVer(rel && rel.tag_name); })
+          .catch(function(){ /* static label stays */ });
+      });
   }catch(e){}
 })();
